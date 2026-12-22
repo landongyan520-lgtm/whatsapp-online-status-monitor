@@ -38,7 +38,7 @@ By default, WhatsApp only shows a contact's real-time "Online" indicator while y
 
 ## Key Features of WeSeen (Formerly WaTracker)
 
-**WeSeen** is a lightweight WhatsApp online status monitor designed for users who want clear, actionable status reports without complicated setup:
+**WeSeen** is a lightweight WhatsApp online status tracker designed for users who want clear, actionable status reports without complicated setup:
 
 - **Instant Online & Offline Alerts:** Receive real-time notifications whenever a selected contact switches between online and offline.
 - **Detailed Activity History Reports:** View daily timelines showing exact login/logout timestamps and how long each session lasted.
