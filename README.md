@@ -7,7 +7,6 @@ A practical guide and checklist explaining how a **WhatsApp online status monito
 - [Comparison: Built-in Features vs. WeSeen](#comparison-built-in-features-vs-weseen)
 - [Key Features of WeSeen (Formerly WaTracker)](#key-features-of-weseen-formerly-watracker)
 - [How to Get Started (Step-by-Step)](#how-to-get-started-step-by-step)
-- [Troubleshooting & Common Issues](#troubleshooting--common-issues)
 - [FAQ](#faq)
 - [Additional Resources](#additional-resources)
 
